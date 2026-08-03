@@ -7,7 +7,7 @@ function GeneralLayout() {
   return (
     <div className="w-full">
       <MegaMenu />
-      <div className="px-21.5">
+      <div className="lg:px-21.5 px-5">
         <HeroCarousel />
         <div className="py-30">
           <MainSection />

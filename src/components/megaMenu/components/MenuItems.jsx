@@ -21,7 +21,7 @@ function MenuItems({ mobile = false }) {
         </button>
 
         {isOpen && (
-          <div className="absolute top-full -left-10 mt-2">
+          <div className="absolute top-full -left-10 mt-2 z-99">
             <DropdownContent />
           </div>
         )}

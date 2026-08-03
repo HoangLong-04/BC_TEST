@@ -17,19 +17,26 @@ function Nav() {
     setIsOpen(false);
   };
   return (
-    <nav className="absolute left-1/2 top-4 z-20 -translate-x-1/2 rounded-full border border-white/30 bg-[#2D2F33]/10">
+    <nav className="absolute left-1/2 top-4 z-20 -translate-x-1/2 rounded-full">
       {/* Desktop */}
-      <div className="hidden items-center gap-2 rounded-full bg-white backdrop-blur-sm md:flex">
-        <button className="flex items-center gap-2 rounded-full bg-[#2D2F33] px-5 py-2 text-xs font-semibold text-white shadow-sm">
+      <div className="hidden relative items-center gap-2 rounded-b-4xl bg-white backdrop-blur-sm md:flex px-3 pb-3">
+        
+        {/* Góc trái lõm */}
+        <div className="absolute top-0 -left-4 h-4 w-4 bg-[#f5f6ed] rounded-tr-4xl z-99" />
+
+        {/* Góc phải lõm */}
+        <div className="absolute top-0 -right-4 h-4 w-4 bg-[#f5f6ed] rounded-tl-4xl z-99" />
+
+        <button className="flex items-center gap-2 rounded-full bg-[#2D2F33] px-6 py-2 text-xs font-semibold text-white shadow-sm">
           <Utensils size={12} /> Ăn uống
         </button>
-        <button className="flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold text-[#292b30] transition hover:bg-[#f7f7f3]">
+        <button className="flex items-center gap-1.5 rounded-full px-6 py-2 text-xs font-semibold text-[#292b30] transition hover:bg-[#f7f7f3]">
           <Store size={12} /> Bán lẻ
           <span className="rounded-full bg-lime-400 px-1.5 py-0.5 text-[8px] font-bold text-[#2D2F33]">
             NEW
           </span>
         </button>
-        <button className="flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold text-[#292b30] transition hover:bg-[#f7f7f3]">
+        <button className="flex items-center gap-1.5 rounded-full px-6 py-2 text-xs font-semibold text-[#292b30] transition hover:bg-[#f7f7f3]">
           <ShoppingBag size={12} /> Dịch vụ
           <span className="rounded-full bg-lime-400 px-1.5 py-0.5 text-[8px] font-bold text-[#2D2F33]">
             NEW
@@ -38,7 +45,9 @@ function Nav() {
       </div>
 
       {/* Mobile */}
-      <div className="relative md:hidden">
+      <div className="relative md:hidden bg-white rounded-b-4xl px-3 pb-3">
+        <div className="absolute top-0 -left-4 h-4 w-4 bg-[#f5f6ed] rounded-tr-4xl z-99" />
+        <div className="absolute top-0 -right-4 h-4 w-4 bg-[#f5f6ed] rounded-tl-4xl z-99" />
         {/* Selected option */}
         <button
           onClick={() => setIsOpen(!isOpen)}

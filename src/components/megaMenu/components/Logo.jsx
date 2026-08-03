@@ -1,13 +1,8 @@
-import React from "react";
+import Logov2 from "../../../assets/Logo-v2.png";
 
-function Logo() {
+function Logo({width, height}) {
   return (
-    <div className="flex items-center">
-      <p className="bg-[#BFFB4F] flex justify-center items-center h-12 w-[47.93px] rounded-full font-bold">
-        Q
-      </p>
-      <p className="font-bold">table</p>
-    </div>
+    <img src={Logov2} alt="" height={height} width={width} />
   );
 }
 

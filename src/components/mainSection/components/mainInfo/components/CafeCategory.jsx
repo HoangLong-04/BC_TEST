@@ -47,9 +47,13 @@ function CafeCategory() {
     <section className="px-3 py-4 sm:px-6 lg:px-0">
       <div className="relative overflow-hidden rounded-[40px] bg-[#f5f6ed] px-5 py-8 sm:px-8 sm:py-10 lg:px-12 lg:py-14">
         <div className="pointer-events-none absolute inset-0 opacity-40">
-          <div className="absolute -left-24 -top-24 h-[500px] w-[500px] rotate-45 border border-[#d9dccd]" />
-          <div className="absolute -right-24 bottom-[-220px] h-[600px] w-[600px] rotate-45 border border-[#d9dccd]" />
+          <div className="absolute left-1/3 top-0 hidden h-4 w-4 -translate-x-1/2 bg-white xl:block 2xl:hidden" />
+          <div className="absolute right-1/3 top-0 hidden h-4 w-4 translate-x-1/2 bg-white xl:block" />
         </div>
+
+        {/* khối */}
+        <div className="absolute h-4 w-4 right-2/3 -translate-x-1.5 top-0 bg-white hidden xl:block" />
+        <div className="absolute h-4 w-4 left-2/3 translate-x-1.5 top-0 bg-white hidden xl:block" />
 
         <div className="relative z-10">
           <div className="hidden min-h-[380px] grid-cols-[320px_1fr] gap-10 md:grid lg:grid-cols-[340px_1fr]">
@@ -83,12 +87,16 @@ function CafeCategory() {
             </div>
 
             <div className="flex min-w-0 items-center justify-center">
-              {" "}
               <div className="aspect-square w-full max-w-[600px] rounded-[28px] bg-white shadow-[0_25px_80px_rgba(0,0,0,0.08)]" />{" "}
             </div>
           </div>
 
-          <div className="md:hidden">
+          {/* Mobile */}
+          <div className="md:hidden px-6 py-6 relative">
+            {/* khối */}
+            <div className="absolute h-4 w-4 right-19 -top-8 bg-white min-[451px]:hidden" />
+            <div className="absolute h-4 w-4 left-19 -top-8 bg-white min-[451px]:hidden" />
+
             <div className="relative mb-6">
               <button
                 onClick={() => setIsOpen(!isOpen)}
@@ -132,22 +140,6 @@ function CafeCategory() {
                   {currentData.description}
                 </p>
               </div>
-
-              {/* <div className="mt-6 space-y-3 pl-5">
-                {categories.map((category) => (
-                  <button
-                    key={category}
-                    onClick={() => setActiveCategory(category)}
-                    className={`w-full text-left text-sm transition ${
-                      activeCategory === category
-                        ? "font-semibold text-[#292b30]"
-                        : "text-[#34352f] hover:text-[#2D2F33]"
-                    }`}
-                  >
-                    {category}
-                  </button>
-                ))}
-              </div> */}
 
               <div className="mt-8 h-[220px] w-full rounded-[22px] bg-white shadow-[0_18px_45px_rgba(0,0,0,0.06)]" />
             </div>
