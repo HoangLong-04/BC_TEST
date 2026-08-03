@@ -7,7 +7,7 @@ function AuthButtons({ mobile = false }) {
       <button className="border border-[#2D2F3333] py-3 px-5 rounded-[80px]">
         Đăng nhập
       </button>
-      <button className="flex gap-2 bg-[#BFFB4F] py-3 px-5 rounded-[80px]">
+      <button className="flex gap-2 justify-center bg-[#BFFB4F] py-3 px-5 rounded-[80px]">
         <p>Sử dụng miễn phí</p>
         <p>
           <ArrowRight />
